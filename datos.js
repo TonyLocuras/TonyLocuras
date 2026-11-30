@@ -1,26 +1,17 @@
 // Este archivo lo crea el panel (admin.html). Lo más cómodo es cambiar la web desde ahí.
-// Última actualización: 25/11/2026, 21:30:37
+// Última actualización: 30/11/2026, 16:58:06
 
 const DATOS = {
   "promociones": [
     {
-      "activa": true,
-      "etiqueta": "BLACK FRIDAY",
-      "titulo": "10 % de cashback",
-      "texto": "Solo jueves 26 y viernes 27. Hasta un 60 % en ofertas + 10 % extra con mi código tonylocura + te devuelven el 10 % de lo que gastes en un cupón para tu próxima compra (llega por email antes del 10 de diciembre).",
+      "activa": false,
+      "etiqueta": "Sorteo especial ",
+      "titulo": "Gana un lote de 300€ en suplementos a elegir ",
+      "texto": "Requisitos:\n1. Seguirme en todas mis redes (link abajo)\n2. Realiza una compra con mi código (Tonylocura) SIN IMPORTE MÍNIMO \n3. Mándame captura de la compra a mi Instagram @tonylocuras.oficial\n\nHABRA 5 GANADORES LOS GANADORES SE ANUNCIARAN EN DIRECTO EN YOUTUBE Y EN MIS HISTORIAS DE INSTAGRAM ",
       "boton": "Aprovechar ahora",
-      "enlace": "https://vitastrong.es/?coupon=Tonylocura",
-      "hasta": "2026-11-27"
-    },
-    {
-      "activa": true,
-      "etiqueta": "BFWEEK",
-      "titulo": "Sorteo 250€",
-      "texto": "Se suma a mi código tonylocura. Aprovecha antes de que se acabe.",
-      "boton": "Aprovechar ahora",
-      "enlace": "https://vitastrong.es/?coupon=Tonylocura",
-      "hasta": "2026-11-22",
-      "extraEnPacks": 60
+      "enlace": "https://vitastrong.es/es/",
+      "hasta": "",
+      "extraEnPacks": 0
     }
   ],
   "nombre": "TonyLocuras",
@@ -253,5 +244,9 @@ const DATOS = {
       ]
     }
   ],
-  "notaFinal": "Enlaces de afiliado: si compras con ellos, me ayudas a seguir grabando."
+  "notaFinal": "Enlaces de afiliado: si compras con ellos, me ayudas a seguir grabando.",
+  "tienda": {
+    "titulo": "Mis carritos Vitastrong",
+    "boton": "Ver mis carritos"
+  }
 };
